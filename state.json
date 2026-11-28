@@ -1,14 +1,14 @@
 {
   "notified": [
-    "20261128-dailyreport"
+    "20261129-dailyreport"
   ],
   "cands": {
-    "20261128": {
-      "18-4": {
+    "20261129": {
+      "18-9": {
         "jcd": 18,
-        "rno": 4,
-        "deadline": "10:09",
-        "axis": "高倉 和士",
+        "rno": 9,
+        "deadline": "12:46",
+        "axis": "川上 剛",
         "verdict": "CAUTION",
         "phase": "事前"
       },
@@ -31,7 +31,7 @@
       "24-11": {
         "jcd": 24,
         "rno": 11,
-        "deadline": "20:17",
+        "deadline": "20:18",
         "axis": "末永 和也",
         "verdict": "CAUTION",
         "phase": "事前"
@@ -44,19 +44,19 @@
         "verdict": "CAUTION",
         "phase": "事前"
       },
-      "13-5": {
-        "jcd": 13,
+      "19-5": {
+        "jcd": 19,
         "rno": 5,
-        "deadline": "12:24",
-        "axis": "仲口 博崇",
+        "deadline": "19:30",
+        "axis": "吉村 正明",
         "verdict": "CAUTION",
         "phase": "事前"
       },
-      "13-6": {
-        "jcd": 13,
-        "rno": 6,
-        "deadline": "12:57",
-        "axis": "上平 真二",
+      "19-8": {
+        "jcd": 19,
+        "rno": 8,
+        "deadline": "20:59",
+        "axis": "若林 将",
         "verdict": "CAUTION",
         "phase": "事前"
       },
@@ -64,15 +64,31 @@
         "jcd": 13,
         "rno": 10,
         "deadline": "15:07",
-        "axis": "守田 俊介",
+        "axis": "秦 英悟",
         "verdict": "CAUTION",
         "phase": "事前"
       },
-      "15-11": {
-        "jcd": 15,
+      "13-11": {
+        "jcd": 13,
         "rno": 11,
-        "deadline": "20:12",
-        "axis": "山田 理央",
+        "deadline": "15:38",
+        "axis": "濱本 優一",
+        "verdict": "CAUTION",
+        "phase": "事前"
+      },
+      "13-12": {
+        "jcd": 13,
+        "rno": 12,
+        "deadline": "16:05",
+        "axis": "土屋 智則",
+        "verdict": "CAUTION",
+        "phase": "事前"
+      },
+      "15-6": {
+        "jcd": 15,
+        "rno": 6,
+        "deadline": "17:36",
+        "axis": "坂本 雄紀",
         "verdict": "CAUTION",
         "phase": "事前"
       }
