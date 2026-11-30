@@ -1,39 +1,78 @@
 {
   "notified": [
-    "20261130-dailyreport",
-    "20261130-review"
+    "20261201-dailyreport"
   ],
   "cands": {
-    "20261130": {
+    "20261201": {
       "19-5": {
         "jcd": 19,
         "rno": 5,
         "deadline": "19:30",
-        "axis": "佐藤 大佑",
+        "axis": "後藤 正宗",
         "verdict": "CAUTION",
         "phase": "事前"
       },
-      "19-11": {
+      "19-8": {
         "jcd": 19,
+        "rno": 8,
+        "deadline": "20:59",
+        "axis": "佐藤 航",
+        "verdict": "CAUTION",
+        "phase": "事前"
+      },
+      "12-5": {
+        "jcd": 12,
+        "rno": 5,
+        "deadline": "17:19",
+        "axis": "和田 兼輔",
+        "verdict": "CAUTION",
+        "phase": "事前"
+      },
+      "21-3": {
+        "jcd": 21,
+        "rno": 3,
+        "deadline": "09:39",
+        "axis": "松山 将吾",
+        "verdict": "CAUTION",
+        "phase": "事前"
+      },
+      "21-4": {
+        "jcd": 21,
+        "rno": 4,
+        "deadline": "10:05",
+        "axis": "前田 聖文",
+        "verdict": "CAUTION",
+        "phase": "事前"
+      },
+      "21-5": {
+        "jcd": 21,
+        "rno": 5,
+        "deadline": "10:34",
+        "axis": "宮田 龍馬",
+        "verdict": "CAUTION",
+        "phase": "事前"
+      },
+      "21-11": {
+        "jcd": 21,
         "rno": 11,
-        "deadline": "22:18",
-        "axis": "飛田 江己",
+        "deadline": "13:47",
+        "axis": "稗田 聖也",
         "verdict": "CAUTION",
         "phase": "事前"
       },
-      "13-10": {
+      "13-5": {
         "jcd": 13,
-        "rno": 10,
-        "deadline": "15:05",
-        "axis": "西村 拓也",
+        "rno": 5,
+        "deadline": "12:25",
+        "axis": "古結 宏",
         "verdict": "CAUTION",
         "phase": "事前"
       },
-      "15-10": {
-        "jcd": 15,
-        "rno": 10,
-        "deadline": "19:42",
-        "axis": "作間 章",
+      "13-6": {
+        "jcd": 13,
+        "rno": 6,
+        "deadline": "12:52",
+        "axis": "藤岡 俊介",
         "verdict": "CAUTION",
         "phase": "事前"
       }
