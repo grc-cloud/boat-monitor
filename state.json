@@ -1,103 +1,38 @@
 {
   "notified": [
-    "20261205-dailyreport",
-    "20261205-review"
+    "20261206-dailyreport"
   ],
   "cands": {
-    "20261205": {
-      "24-10": {
+    "20261206": {
+      "24-5": {
         "jcd": 24,
-        "rno": 10,
-        "deadline": "19:49",
-        "axis": "前田 翔",
-        "verdict": "CAUTION",
-        "phase": "事前"
-      },
-      "24-12": {
-        "jcd": 24,
-        "rno": 12,
-        "deadline": "20:45",
-        "axis": "馬袋 義則",
-        "verdict": "CAUTION",
-        "phase": "事前"
-      },
-      "19-5": {
-        "jcd": 19,
         "rno": 5,
-        "deadline": "19:30",
-        "axis": "佐藤 航",
-        "verdict": "CAUTION",
-        "phase": "事前"
-      },
-      "12-5": {
-        "jcd": 12,
-        "rno": 5,
-        "deadline": "17:06",
-        "axis": "片橋 幸貴",
-        "verdict": "CAUTION",
-        "phase": "事前"
-      },
-      "12-7": {
-        "jcd": 12,
-        "rno": 7,
-        "deadline": "17:58",
-        "axis": "山本 隆幸",
-        "verdict": "CAUTION",
-        "phase": "事前"
-      },
-      "12-9": {
-        "jcd": 12,
-        "rno": 9,
-        "deadline": "18:58",
-        "axis": "鰐部 太空海",
-        "verdict": "CAUTION",
-        "phase": "事前"
-      },
-      "12-12": {
-        "jcd": 12,
-        "rno": 12,
-        "deadline": "20:36",
-        "axis": "平田 忠則",
-        "verdict": "CAUTION",
-        "phase": "事前"
-      },
-      "21-4": {
-        "jcd": 21,
-        "rno": 4,
-        "deadline": "10:05",
-        "axis": "松山 将吾",
+        "deadline": "17:10",
+        "axis": "笠置 博之",
         "verdict": "CAUTION",
         "phase": "事前"
       },
       "22-1": {
         "jcd": 22,
         "rno": 1,
-        "deadline": "10:43",
-        "axis": "栗城 匠",
+        "deadline": "10:49",
+        "axis": "海野 康志郎",
         "verdict": "CAUTION",
         "phase": "事前"
       },
-      "22-11": {
+      "22-12": {
         "jcd": 22,
-        "rno": 11,
-        "deadline": "15:53",
-        "axis": "渡邉 優美",
+        "rno": 12,
+        "deadline": "16:30",
+        "axis": "竹井 奈美",
         "verdict": "CAUTION",
         "phase": "事前"
       },
       "15-8": {
         "jcd": 15,
         "rno": 8,
-        "deadline": "18:40",
-        "axis": "古賀 繁輝",
-        "verdict": "CAUTION",
-        "phase": "事前"
-      },
-      "15-11": {
-        "jcd": 15,
-        "rno": 11,
-        "deadline": "20:13",
-        "axis": "山田 理央",
+        "deadline": "18:23",
+        "axis": "市川 哲也",
         "verdict": "CAUTION",
         "phase": "事前"
       }
