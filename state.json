@@ -1,31 +1,30 @@
 {
   "notified": [
-    "20261206-dailyreport",
-    "20261206-review"
+    "20261207-dailyreport"
   ],
   "cands": {
-    "20261206": {
-      "24-5": {
+    "20261207": {
+      "24-7": {
         "jcd": 24,
-        "rno": 5,
-        "deadline": "17:10",
-        "axis": "笠置 博之",
+        "rno": 7,
+        "deadline": "18:04",
+        "axis": "前田 翔",
+        "verdict": "CAUTION",
+        "phase": "事前"
+      },
+      "24-10": {
+        "jcd": 24,
+        "rno": 10,
+        "deadline": "19:36",
+        "axis": "馬袋 義則",
         "verdict": "CAUTION",
         "phase": "事前"
       },
       "22-1": {
         "jcd": 22,
         "rno": 1,
-        "deadline": "10:49",
-        "axis": "海野 康志郎",
-        "verdict": "CAUTION",
-        "phase": "事前"
-      },
-      "22-12": {
-        "jcd": 22,
-        "rno": 12,
-        "deadline": "16:30",
-        "axis": "竹井 奈美",
+        "deadline": "10:47",
+        "axis": "佐々木 康幸",
         "verdict": "CAUTION",
         "phase": "事前"
       },
@@ -33,7 +32,15 @@
         "jcd": 15,
         "rno": 8,
         "deadline": "18:23",
-        "axis": "市川 哲也",
+        "axis": "大須賀 友",
+        "verdict": "CAUTION",
+        "phase": "事前"
+      },
+      "15-11": {
+        "jcd": 15,
+        "rno": 11,
+        "deadline": "19:58",
+        "axis": "田口 節子",
         "verdict": "CAUTION",
         "phase": "事前"
       }
