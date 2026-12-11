@@ -1,87 +1,94 @@
 {
   "notified": [
-    "20261211-dailyreport",
-    "20261211-review"
+    "20261212-dailyreport"
   ],
   "cands": {
-    "20261211": {
-      "19-5": {
-        "jcd": 19,
+    "20261212": {
+      "18-1": {
+        "jcd": 18,
+        "rno": 1,
+        "deadline": "08:43",
+        "axis": "末永 祐輝",
+        "verdict": "CAUTION",
+        "phase": "事前"
+      },
+      "18-3": {
+        "jcd": 18,
+        "rno": 3,
+        "deadline": "09:35",
+        "axis": "竹井 貴史",
+        "verdict": "CAUTION",
+        "phase": "事前"
+      },
+      "18-4": {
+        "jcd": 18,
+        "rno": 4,
+        "deadline": "10:01",
+        "axis": "松田 祐季",
+        "verdict": "CAUTION",
+        "phase": "事前"
+      },
+      "12-5": {
+        "jcd": 12,
         "rno": 5,
-        "deadline": "17:10",
-        "axis": "作間 章",
+        "deadline": "17:19",
+        "axis": "西野 翔太",
         "verdict": "CAUTION",
         "phase": "事前"
       },
-      "19-7": {
-        "jcd": 19,
-        "rno": 7,
-        "deadline": "18:04",
-        "axis": "坂本 雄紀",
+      "12-11": {
+        "jcd": 12,
+        "rno": 11,
+        "deadline": "20:16",
+        "axis": "石川 真二",
         "verdict": "CAUTION",
         "phase": "事前"
       },
-      "19-9": {
-        "jcd": 19,
-        "rno": 9,
-        "deadline": "19:04",
-        "axis": "和田 拓也",
+      "21-3": {
+        "jcd": 21,
+        "rno": 3,
+        "deadline": "09:43",
+        "axis": "尾上 雅也",
         "verdict": "CAUTION",
         "phase": "事前"
       },
       "21-4": {
         "jcd": 21,
         "rno": 4,
-        "deadline": "10:01",
-        "axis": "吉田 凌太朗",
-        "verdict": "CAUTION",
-        "phase": "事前"
-      },
-      "21-5": {
-        "jcd": 21,
-        "rno": 5,
-        "deadline": "10:28",
-        "axis": "伊藤 誠二",
+        "deadline": "10:09",
+        "axis": "渡辺 浩司",
         "verdict": "CAUTION",
         "phase": "事前"
       },
       "21-11": {
         "jcd": 21,
         "rno": 11,
-        "deadline": "13:42",
-        "axis": "尾上 雅也",
+        "deadline": "13:50",
+        "axis": "内堀 学",
         "verdict": "CAUTION",
         "phase": "事前"
       },
       "21-12": {
         "jcd": 21,
         "rno": 12,
-        "deadline": "14:21",
-        "axis": "三角 哲男",
+        "deadline": "14:26",
+        "axis": "松田 大志郎",
         "verdict": "CAUTION",
         "phase": "事前"
       },
-      "13-12": {
-        "jcd": 13,
-        "rno": 12,
-        "deadline": "16:15",
-        "axis": "西橋 奈未",
-        "verdict": "CAUTION",
-        "phase": "事前"
-      },
-      "20-11": {
+      "20-7": {
         "jcd": 20,
-        "rno": 11,
-        "deadline": "19:58",
-        "axis": "金子 賢志",
+        "rno": 7,
+        "deadline": "17:55",
+        "axis": "柳内 敬太",
         "verdict": "CAUTION",
         "phase": "事前"
       },
-      "20-12": {
+      "20-10": {
         "jcd": 20,
-        "rno": 12,
-        "deadline": "20:30",
-        "axis": "米丸 乃絵",
+        "rno": 10,
+        "deadline": "19:25",
+        "axis": "高岡 竜也",
         "verdict": "CAUTION",
         "phase": "事前"
       }
